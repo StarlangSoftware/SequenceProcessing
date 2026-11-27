@@ -6,7 +6,7 @@
 
     <groupId>io.github.starlangsoftware</groupId>
     <artifactId>SequenceProcessing</artifactId>
-    <version>1.0.3</version>
+    <version>1.0.4</version>
     <packaging>jar</packaging>
 
     <name>NlpToolkit.SequenceProcessing</name>
@@ -59,7 +59,7 @@
         <dependency>
             <groupId>io.github.starlangsoftware</groupId>
             <artifactId>ComputationalGraph</artifactId>
-            <version>1.0.21</version>
+            <version>1.0.22</version>
         </dependency>
         <dependency>
             <groupId>junit</groupId>
